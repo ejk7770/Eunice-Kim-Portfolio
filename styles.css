@@ -704,7 +704,7 @@ h3,
 
 .research-column h2 {
   margin: 0;
-  font-size: clamp(2.1rem, 2.6vw, 3.4rem);
+  font-size: 1.75rem;
   font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 1.1;
